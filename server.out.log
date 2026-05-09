@@ -1,0 +1,8 @@
+
+> secure-todo-api@1.0.0 start
+> node server.js
+
+◇ injected env (2) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+DB function called
+Server running on port 5000
+MongoDB Connected
